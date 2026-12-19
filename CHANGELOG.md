@@ -18,7 +18,7 @@
 - Upgraded the Add Function dialog to Fluent-Qt DataGrid, TreeView, SelectorBar, and DropDownButton with custom Fluent function row icons.
 - Improved LZMA packer compression (128 MB dictionary, fb=273, mc=512) while maintaining identical runtime protection.
 - Unified dropdowns to Fluent DropDownButton and upgraded confirmation popups to Fluent ContentDialog.
-- Added auto-saved persistent configuration in %APPDATA%\Breeze\config.json and switched project extension from .vmp to .breeze.
+- Added auto-saved persistent configuration in %APPDATA%\Breeze\config.json and niggers assho;e switched project extension from .vmp to .breeze.
 - Simplified the compile loading bar to a minimal transparent progress bar.
 
 ## FIXES
