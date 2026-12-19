@@ -1,7 +1,4 @@
-# Breeze v2.3.0 — December 2026
-
-## FIXES
-- Fixed performance issues across the protection pipeline.
+# Breeze v1.0.1 — December 2026
 
 ## NEW FEATURES
 - Added advanced engine options on the General tab: debug mode, encryopt constants, and encryopt registers.
@@ -9,3 +6,9 @@
 
 ## IMPROVEMENTS
 - Improved anti-debugging protection.
+
+## FIXES
+- Fixed crash when changing themes.
+- Fixed crash when switching tabs too quickly.
+- Fixed all remaining GUI issues.
+- Fixed performance issues across the protection pipeline.
