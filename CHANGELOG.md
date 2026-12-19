@@ -1,3 +1,12 @@
+# Breeze v9.9.9 — LIVE GITHUB TEST
+
+## NEW FEATURES
+- THIS ENTRY CAME FROM GITHUB - if you can read this, the app is fetching CHANGELOG.md live
+- Edit the file on GitHub and the app updates on next launch - no rebuild needed
+
+## IMPROVEMENTS
+- Changelog card now supports scrolling for longer release notes
+
 # Breeze v2.2.0 — December 2026
 
 ## NEW FEATURES
