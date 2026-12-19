@@ -17,3 +17,6 @@
 - Fixed Auto-save project and Show status bar live toggles.
 - Silenced Windows notification alert sounds triggered by Toast popups in Qt 5.15.
 - Fixed the black bar behind the Lock to Serial Number toggle switch and removed the top-left flash when loading files.
+
+## TEST SECTION
+- GITHUB FETCH TEST 12345 - if you can read this the remote changelog works
